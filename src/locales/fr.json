@@ -1,0 +1,168 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "projects": "Projets",
+    "skills": "Compétences",
+    "formations": "Formations",
+    "contact": "Contact",
+    "contactMe": "Me contacter"
+  },
+  "hero": {
+    "name": "Erjot CINE",
+    "title": "Développeur",
+    "subtitle": "Full-Stack",
+    "description": "Création d'applications web modernes et performantes avec expertise en JavaScript, Java, Python & PHP",
+    "viewProjects": "Voir mes projets",
+    "contactMe": "Me contacter"
+  },
+  "about": {
+    "title": "À propos",
+    "subtitle": "propos",
+    "description": "Passionné par le code et l'innovation technologique",
+    "text1": "Développeur full-stack avec une solide expertise en développement web moderne. Je crée des solutions digitales performantes, du frontend au backend, en passant par la gestion de serveurs et l'architecture d'applications.",
+    "text2": "Spécialisé dans les technologies JavaScript (React, Node.js), Java (JavaFX, Java EE), Python, je maîtrise également la gestion des serveurs pour déployer des solutions complètes et scalables.",
+    "downloadCV": "Télécharger mon CV",
+    "highlights": {
+      "experience": {
+        "title": "1+ an d'expérience",
+        "description": "Développement web et applications"
+      },
+      "projects": {
+        "title": "5+ projets livrés",
+        "description": "Sites, apps et solutions sur mesure"
+      },
+      "learning": {
+        "title": "Formation continue",
+        "description": "Veille technologique constante"
+      }
+    }
+  },
+  "projects": {
+    "title": "Mes",
+    "subtitle": "Projets",
+    "description": "Découvrez une sélection de mes réalisations",
+    "all": "Tous",
+    "web": "Web",
+    "mobile": "Mobile",
+    "desktop": "Desktop",
+    "backend": "Backend",
+    "cms": "CMS",
+    "devops": "DevOps",
+    "code": "Code",
+    "demo": "Démo",
+    "items": {
+      "ecommerce": {
+        "title": "E-commerce Platform",
+        "description": "Plateforme e-commerce complète avec gestion des commandes, paiements et backend"
+      },
+      "javafx": {
+        "title": "Application JavaFX",
+        "description": "Application desktop de gestion avec interface moderne et base de données"
+      },
+      "api": {
+        "title": "API REST Java EE",
+        "description": "API RESTful sécurisée avec authentification JWT et documentation OpenAPI"
+      },
+      "wordpress": {
+        "title": "WordPress Custom Theme",
+        "description": "Thème WordPress sur mesure avec builder personnalisé et SEO optimisé"
+      },
+      "dashboard": {
+        "title": "Data Analysis Dashboard",
+        "description": "Dashboard d'analyse de données avec visualisations interactives"
+      },
+      "server": {
+        "title": "Server Management Tool",
+        "description": "Outil de gestion et monitoring de serveurs avec alertes automatiques"
+      },
+      "mobileEcommerce": {
+        "title": "App Mobile E-commerce",
+        "description": "Application mobile de shopping avec paiement intégré et notifications push"
+      },
+      "fitness": {
+        "title": "App de Fitness Tracking",
+        "description": "Application mobile de suivi fitness avec intégration capteurs et analytics"
+      },
+      "chat": {
+        "title": "Chat en Temps Réel",
+        "description": "Application de messagerie instantanée avec appels audio/vidéo et partage de médias"
+      }
+    }
+  },
+  "skills": {
+    "title": "Stack",
+    "subtitle": "Technique",
+    "description": "Technologies et outils que je maîtrise",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "databases": "Databases & Tools",
+    "cms": "CMS & Others"
+  },
+  "contact": {
+    "title": "Travaillons",
+    "subtitle": "ensemble",
+    "description": "Un projet en tête ? Discutons-en !",
+    "contactMe": "Me contacter",
+    "modal": {
+      "title": "Contactez-moi",
+      "description": "Remplissez ce formulaire et je vous répondrai dans les plus brefs délais",
+      "name": "Nom complet",
+      "namePlaceholder": "Erjot CINE",
+      "email": "Email",
+      "emailPlaceholder": "votre.email@exemple.com",
+      "message": "Message",
+      "messagePlaceholder": "Décrivez votre projet...",
+      "sending": "Envoi en cours...",
+      "send": "Envoyer le message",
+      "validating": "Vérification...",
+      "valid": "Email valide",
+      "validCustom": "Email valide (domaine personnalisé)",
+      "invalid": "Format d'email invalide",
+      "errors": {
+        "fillAll": "Veuillez remplir tous les champs",
+        "invalidEmail": "Veuillez entrer une adresse email valide",
+        "sendError": "Erreur lors de l'envoi du message. Veuillez réessayer.",
+        "notConfigured": "⚠️ EmailJS non configuré ! Veuillez suivre le guide CONFIGURATION_RAPIDE.md pour configurer EmailJS.",
+        "emptyRecipient": "⚠️ Adresse destinataire vide. Vérifiez la configuration du template EmailJS.",
+        "invalidEmailFormat": "Adresse email invalide. Veuillez vérifier votre email.",
+        "serviceNotFound": "Service EmailJS non configuré. Veuillez configurer EmailJS.",
+        "templateNotFound": "Template EmailJS non trouvé. Veuillez vérifier la configuration.",
+        "invalidKey": "Clé publique EmailJS invalide. Veuillez vérifier la configuration.",
+        "networkError": "Erreur de connexion. Vérifiez votre connexion internet."
+      },
+      "success": "Message envoyé avec succès ! Je vous répondrai bientôt."
+    }
+  },
+  "footer": {
+    "tagline": "Développeur Full-Stack passionné",
+    "rights": "Tous droits réservés."
+  },
+  "language": {
+    "change": "Changer la langue",
+    "french": "Français",
+    "english": "Anglais",
+    "creole": "Créole"
+  },
+  "formations": {
+    "title": "Formations",
+    "subtitle": "Payantes",
+    "description": "Développez vos compétences avec nos formations professionnelles",
+    "buyNow": "Acheter ${{price}}",
+    "loading": "Chargement des formations...",
+    "processing": "Traitement en cours...",
+    "retry": "Réessayer",
+    "noFormations": "Aucune formation disponible pour le moment",
+    "level": {
+      "débutant": "Débutant",
+      "intermédiaire": "Intermédiaire",
+      "avancé": "Avancé"
+    },
+    "errors": {
+      "loadFailed": "Erreur lors du chargement des formations",
+      "checkoutFailed": "Erreur lors de la création de la session de paiement",
+      "noCheckoutUrl": "Impossible d'obtenir l'URL de paiement"
+    }
+  }
+}
+

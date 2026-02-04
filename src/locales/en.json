@@ -1,0 +1,168 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects",
+    "skills": "Skills",
+    "formations": "Courses",
+    "contact": "Contact",
+    "contactMe": "Contact me"
+  },
+  "hero": {
+    "name": "Erjot CINE",
+    "title": "Developer",
+    "subtitle": "Full-Stack",
+    "description": "Creating modern and performant web applications with expertise in JavaScript, Java, Python & PHP",
+    "viewProjects": "View my projects",
+    "contactMe": "Contact me"
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "About",
+    "description": "Passionate about code and technological innovation",
+    "text1": "Full-stack developer with solid expertise in modern web development. I create performant digital solutions, from frontend to backend, including server management and application architecture.",
+    "text2": "Specialized in JavaScript technologies (React, Node.js), Java (JavaFX, Java EE), Python, I also master server management to deploy complete and scalable solutions.",
+    "downloadCV": "Download my CV",
+    "highlights": {
+      "experience": {
+        "title": "1+ year of experience",
+        "description": "Web and application development"
+      },
+      "projects": {
+        "title": "5+ projects delivered",
+        "description": "Sites, apps and custom solutions"
+      },
+      "learning": {
+        "title": "Continuous learning",
+        "description": "Constant technological watch"
+      }
+    }
+  },
+  "projects": {
+    "title": "My",
+    "subtitle": "Projects",
+    "description": "Discover a selection of my achievements",
+    "all": "All",
+    "web": "Web",
+    "mobile": "Mobile",
+    "desktop": "Desktop",
+    "backend": "Backend",
+    "cms": "CMS",
+    "devops": "DevOps",
+    "code": "Code",
+    "demo": "Demo",
+    "items": {
+      "ecommerce": {
+        "title": "E-commerce Platform",
+        "description": "Complete e-commerce platform with order management, payments and backend"
+      },
+      "javafx": {
+        "title": "JavaFX Application",
+        "description": "Desktop management application with modern interface and database"
+      },
+      "api": {
+        "title": "Java EE REST API",
+        "description": "Secure RESTful API with JWT authentication and OpenAPI documentation"
+      },
+      "wordpress": {
+        "title": "WordPress Custom Theme",
+        "description": "Custom WordPress theme with custom builder and SEO optimized"
+      },
+      "dashboard": {
+        "title": "Data Analysis Dashboard",
+        "description": "Data analysis dashboard with interactive visualizations"
+      },
+      "server": {
+        "title": "Server Management Tool",
+        "description": "Server management and monitoring tool with automatic alerts"
+      },
+      "mobileEcommerce": {
+        "title": "Mobile E-commerce App",
+        "description": "Mobile shopping application with integrated payment and push notifications"
+      },
+      "fitness": {
+        "title": "Fitness Tracking App",
+        "description": "Mobile fitness tracking application with sensor integration and analytics"
+      },
+      "chat": {
+        "title": "Real-Time Chat",
+        "description": "Instant messaging application with audio/video calls and media sharing"
+      }
+    }
+  },
+  "skills": {
+    "title": "Tech",
+    "subtitle": "Stack",
+    "description": "Technologies and tools I master",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "databases": "Databases & Tools",
+    "cms": "CMS & Others"
+  },
+  "contact": {
+    "title": "Let's work",
+    "subtitle": "together",
+    "description": "Have a project in mind? Let's discuss it!",
+    "contactMe": "Contact me",
+    "modal": {
+      "title": "Contact me",
+      "description": "Fill out this form and I will get back to you as soon as possible",
+      "name": "Full name",
+      "namePlaceholder": "Erjot CINE",
+      "email": "Email",
+      "emailPlaceholder": "your.email@example.com",
+      "message": "Message",
+      "messagePlaceholder": "Describe your project...",
+      "sending": "Sending...",
+      "send": "Send message",
+      "validating": "Validating...",
+      "valid": "Valid email",
+      "validCustom": "Valid email (custom domain)",
+      "invalid": "Invalid email format",
+      "errors": {
+        "fillAll": "Please fill in all fields",
+        "invalidEmail": "Please enter a valid email address",
+        "sendError": "Error sending message. Please try again.",
+        "notConfigured": "⚠️ EmailJS not configured! Please follow the CONFIGURATION_RAPIDE.md guide to configure EmailJS.",
+        "emptyRecipient": "⚠️ Empty recipient address. Check your EmailJS template configuration.",
+        "invalidEmailFormat": "Invalid email address. Please check your email.",
+        "serviceNotFound": "EmailJS service not configured. Please configure EmailJS.",
+        "templateNotFound": "EmailJS template not found. Please check the configuration.",
+        "invalidKey": "Invalid EmailJS public key. Please check the configuration.",
+        "networkError": "Connection error. Check your internet connection."
+      },
+      "success": "Message sent successfully! I will get back to you soon."
+    }
+  },
+  "footer": {
+    "tagline": "Passionate Full-Stack Developer",
+    "rights": "All rights reserved."
+  },
+  "language": {
+    "change": "Change language",
+    "french": "French",
+    "english": "English",
+    "creole": "Creole"
+  },
+  "formations": {
+    "title": "Paid",
+    "subtitle": "Courses",
+    "description": "Develop your skills with our professional courses",
+    "buyNow": "Buy ${{price}}",
+    "loading": "Loading courses...",
+    "processing": "Processing...",
+    "retry": "Retry",
+    "noFormations": "No courses available at the moment",
+    "level": {
+      "débutant": "Beginner",
+      "intermédiaire": "Intermediate",
+      "avancé": "Advanced"
+    },
+    "errors": {
+      "loadFailed": "Error loading courses",
+      "checkoutFailed": "Error creating payment session",
+      "noCheckoutUrl": "Unable to get payment URL"
+    }
+  }
+}
+

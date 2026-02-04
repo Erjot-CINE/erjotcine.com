@@ -1,0 +1,168 @@
+{
+  "nav": {
+    "home": "Kay",
+    "about": "Sou mwen",
+    "projects": "Pwojè",
+    "skills": "Konpetans",
+    "formations": "Fòmasyon",
+    "contact": "Kontakte",
+    "contactMe": "Kontakte m"
+  },
+  "hero": {
+    "name": "Erjot CINE",
+    "title": "Devlopè",
+    "subtitle": "Full-Stack",
+    "description": "Kreye aplikasyon wèb modèn ak pèfòmans ak ekspètiz nan JavaScript, Java, Python & PHP",
+    "viewProjects": "Wè pwojè mwen yo",
+    "contactMe": "Kontakte m"
+  },
+  "about": {
+    "title": "Sou",
+    "subtitle": "mwen",
+    "description": "Pasyone pou kòd ak inovasyon teknolojik",
+    "text1": "Devlopè full-stack ak yon ekspètiz solid nan devlopman wèb modèn. Mwen kreye solisyon dijital pèfòmans, soti nan frontend rive nan backend, pase nan jesyon sèvè ak achitekti aplikasyon.",
+    "text2": "Espesyalize nan teknoloji JavaScript (React, Node.js), Java (JavaFX, Java EE), Python, mwen mètize tou jesyon sèvè pou deplwaye solisyon konplè ak skalab.",
+    "downloadCV": "Telechaje CV mwen an",
+    "highlights": {
+      "experience": {
+        "title": "1+ an eksperyans",
+        "description": "Devlopman wèb ak aplikasyon"
+      },
+      "projects": {
+        "title": "5+ pwojè livre",
+        "description": "Sit, aplikasyon ak solisyon sou mezi"
+      },
+      "learning": {
+        "title": "Fòmasyon kontinyèl",
+        "description": "Vey teknolojik konstan"
+      }
+    }
+  },
+  "projects": {
+    "title": "Pwojè",
+    "subtitle": "mwen yo",
+    "description": "Dekouvri yon seleksyon nan reyalizasyon mwen yo",
+    "all": "Tout",
+    "web": "Wèb",
+    "mobile": "Mobil",
+    "desktop": "Desktop",
+    "backend": "Backend",
+    "cms": "CMS",
+    "devops": "DevOps",
+    "code": "Kòd",
+    "demo": "Demo",
+    "items": {
+      "ecommerce": {
+        "title": "Platfòm E-commerce",
+        "description": "Platfòm e-commerce konplè ak jesyon kòmand, pèman ak backend"
+      },
+      "javafx": {
+        "title": "Aplikasyon JavaFX",
+        "description": "Aplikasyon desktop jesyon ak koòdone modèn ak baz done"
+      },
+      "api": {
+        "title": "API REST Java EE",
+        "description": "API RESTful sekirize ak otantifikasyon JWT ak dokimantasyon OpenAPI"
+      },
+      "wordpress": {
+        "title": "Tèm WordPress Personnalisé",
+        "description": "Tèm WordPress sou mezi ak builder personnalisé ak SEO optimize"
+      },
+      "dashboard": {
+        "title": "Dashboard Analiz Done",
+        "description": "Dashboard analiz done ak vizyalizasyon entèaktif"
+      },
+      "server": {
+        "title": "Zouti Jesyon Sèvè",
+        "description": "Zouti jesyon ak siveyans sèvè ak alèt otomatik"
+      },
+      "mobileEcommerce": {
+        "title": "App Mobil E-commerce",
+        "description": "Aplikasyon mobil fè makèt ak pèman entegre ak notifikasyon push"
+      },
+      "fitness": {
+        "title": "App Sivi Fitness",
+        "description": "Aplikasyon mobil sivi fitness ak entegrasyon kaptè ak analytics"
+      },
+      "chat": {
+        "title": "Chat an Tan Reyèl",
+        "description": "Aplikasyon mesaj enstantane ak apèl odyo/videyo ak pataj medya"
+      }
+    }
+  },
+  "skills": {
+    "title": "Stack",
+    "subtitle": "Teknik",
+    "description": "Teknoloji ak zouti mwen mètize",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "databases": "Baz Done & Zouti",
+    "cms": "CMS & Lòt"
+  },
+  "contact": {
+    "title": "Ann travay",
+    "subtitle": "ansanm",
+    "description": "Gen yon pwojè nan tèt ou? Ann pale sou li!",
+    "contactMe": "Kontakte m",
+    "modal": {
+      "title": "Kontakte m",
+      "description": "Rempli fòmilè sa a epi mwen pral reponn ou pi vit posib",
+      "name": "Non konplè",
+      "namePlaceholder": "Erjot CINE",
+      "email": "Imèl",
+      "emailPlaceholder": "imèl.ou@egzanp.com",
+      "message": "Mesaj",
+      "messagePlaceholder": "Dekri pwojè ou a...",
+      "sending": "Ap voye...",
+      "send": "Voye mesaj la",
+      "validating": "Ap verifye...",
+      "valid": "Imèl valab",
+      "validCustom": "Imèl valab (domèn personnalisé)",
+      "invalid": "Fòma imèl envalab",
+      "errors": {
+        "fillAll": "Tanpri ranpli tout chan yo",
+        "invalidEmail": "Tanpri antre yon adrès imèl valab",
+        "sendError": "Erè lè w ap voye mesaj la. Tanpri eseye ankò.",
+        "notConfigured": "⚠️ EmailJS pa konfigure! Tanpri swiv gid CONFIGURATION_RAPIDE.md pou konfigure EmailJS.",
+        "emptyRecipient": "⚠️ Adrès destinatè vid. Tcheke konfigirasyon template EmailJS ou a.",
+        "invalidEmailFormat": "Adrès imèl envalab. Tanpri tcheke imèl ou a.",
+        "serviceNotFound": "Sèvis EmailJS pa konfigure. Tanpri konfigure EmailJS.",
+        "templateNotFound": "Template EmailJS pa jwenn. Tanpri tcheke konfigirasyon an.",
+        "invalidKey": "Kle piblik EmailJS envalab. Tanpri tcheke konfigirasyon an.",
+        "networkError": "Erè koneksyon. Tcheke koneksyon entènèt ou a."
+      },
+      "success": "Mesaj voye avèk siksè! Mwen pral reponn ou byento."
+    }
+  },
+  "footer": {
+    "tagline": "Devlopè Full-Stack pasyone",
+    "rights": "Tout dwa rezève."
+  },
+  "language": {
+    "change": "Chanje lang",
+    "french": "Franse",
+    "english": "Angle",
+    "creole": "Kreyòl"
+  },
+  "formations": {
+    "title": "Fòmasyon",
+    "subtitle": "Peye",
+    "description": "Devlope konpetans ou ak fòmasyon pwofesyonèl nou yo",
+    "buyNow": "Achte ${{price}}",
+    "loading": "Chaje fòmasyon yo...",
+    "processing": "Ap trete...",
+    "retry": "Eseye ankò",
+    "noFormations": "Pa gen fòmasyon disponib pou moman sa a",
+    "level": {
+      "débutant": "Kòmanse",
+      "intermédiaire": "Mwayen",
+      "avancé": "Avanse"
+    },
+    "errors": {
+      "loadFailed": "Erè lè w ap chaje fòmasyon yo",
+      "checkoutFailed": "Erè lè w ap kreye sesyon pèman an",
+      "noCheckoutUrl": "Pa ka jwenn URL pèman an"
+    }
+  }
+}
+
